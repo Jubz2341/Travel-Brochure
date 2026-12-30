@@ -21,3 +21,14 @@ cd Travel-Brochure
 ```
 
 No build step is needed to open the HTML pages.
+
+
+## Demo screenshots
+
+Home, attractions and activities pages of the travel brochure.
+
+![Travel brochure home page](12-Travel-Brochure%201.webp)
+
+![Travel brochure attractions page](12-Travel-Brochure%202.webp)
+
+![Travel brochure activities page](12-Travel-Brochure%203.webp)
