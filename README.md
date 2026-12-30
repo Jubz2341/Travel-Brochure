@@ -1,15 +1,23 @@
-# Travel-Brochure
-A responsive travel brochure website designed to showcase travel destinations, attractions, and travel information in an engaging and user-friendly format.
+# Travel Brochure Website
 
-# Project Overview
+A multi-page travel website showcasing destinations, attractions, accommodations and practical travel information. Created as part of COMP 2057 coursework.
 
-This project was created as part of COMP 2057 coursework. The website presents travel-related content through a modern web interface, providing visitors with destination information, images, and travel recommendations.
+## What visitors can explore
 
-# Features
+- [Home](index.html) and [about](about.html) pages
+- [Attractions](attractions.html), [activities](activities.html) and [events](events.html)
+- [Accommodations](accommodations.html) and [dining](dining.html)
+- [Travel tips](tips.html), [contact](contact.html) and [citations](citations.html)
 
-- Responsive design for desktop and mobile devices
-- Attractive travel destination showcase
-- Easy-to-navigate layout
-- High-quality images and travel content
-- Interactive user experience
-- Clean and modern UI design
+The site uses a responsive layout, destination imagery and navigation between pages.
+
+## View locally
+
+Download or clone the repository, keep the images alongside the HTML pages, and open index.html in a web browser.
+
+```bash
+git clone https://github.com/Jubz2341/Travel-Brochure.git
+cd Travel-Brochure
+```
+
+No build step is needed to open the HTML pages.
